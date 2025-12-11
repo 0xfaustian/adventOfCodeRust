@@ -1,0 +1,10 @@
+[package]
+name = "advent1"
+version = "0.1.0"
+edition = "2021"
+
+[[bin]]
+name = "day1P1"
+path = "src/bin/day1P1.rs"
+
+[dependencies]
